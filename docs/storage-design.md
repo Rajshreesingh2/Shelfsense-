@@ -44,4 +44,9 @@ Reads keep working. Free space is monitored and a warning is raised early.
 
 ## 8. When is an invoice number assigned?
 
-TODO
+## 8. When is an invoice number assigned?
+When the single InvoiceIssued event is applied from the log. There is no separate
+reservation step. The number is the shop's invoice counter at that point in log
+order, so replay always gives the same numbers. A crash leaves either a valid
+invoice with its number or nothing. Cancellations create credit notes in a separate
+series instead of deleting invoices.
