@@ -42,7 +42,7 @@ New writes are rejected with a clear error and nothing is acknowledged unless it
 was saved. A half-written record is discarded on recovery like a torn write.
 Reads keep working. Free space is monitored and a warning is raised early.
 
-## 8. When is an invoice number assigned?
+
 
 ## 8. When is an invoice number assigned?
 When the single InvoiceIssued event is applied from the log. There is no separate
